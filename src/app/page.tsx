@@ -539,7 +539,7 @@ export default function Home() {
       <BackgroundLines>
         <div className="relative z-10 flex flex-col items-center justify-center min-h-screen py-20 gap-8">
           <p className="text-muted-foreground text-base mb-4">
-            I'm a Software Developer who's proficient in all realms of technology
+            I'm a Software Developer who's aspiration is to be proficient in all realms of technology
           </p>
           <TypewriterEffect words={words} />
         </div>
