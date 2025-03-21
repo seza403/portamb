@@ -518,7 +518,7 @@ export default function Home() {
 <p className="text-1.1xl text-muted-foreground mt-4">
 <ul style={{ listStyleType: 'disc', paddingLeft: '20px' }}>
 <li >Utilised Python for scripting and automation to streamline supply chain processes and improve efficiency.</li>
-<li>Created internal programs using Java, JavaScript and HTML to streamline reporting processes.</li>
+<li>Created internal programs using Java and JavaScript to streamline reporting processes.</li>
 <li>Provided data analysis and reporting to business associates using SAP and Power BI programs.</li>
 <li>Automated daily tasks and identified improvement projects to enhance workflow efficiency.</li>
 <li>Collaborated with various internal and external stakeholders including logistics, sales, and customer service teams to create streamlined software.</li>
@@ -539,7 +539,7 @@ export default function Home() {
       <BackgroundLines>
         <div className="relative z-10 flex flex-col items-center justify-center min-h-screen py-20 gap-8">
           <p className="text-muted-foreground text-base mb-4">
-            Come see what I've been up to
+            I'm a Software Developer who's proficient in all realms of technology
           </p>
           <TypewriterEffect words={words} />
         </div>
@@ -554,36 +554,31 @@ export default function Home() {
             detail-oriented software developer with extensive proficiency in
             Python, Java, JavaScript, C++, and a diverse range of other
             programming languages and tools. My expertise spans various areas of
-            software development, including front-end and back-end technologies,
-            automation, and machine learning, enabling me to deliver
-            comprehensive and streamlined solutions. I specialise in modern
-            frameworks and libraries such as React, Node.js, Express, and
-            Springboot, empowering me to build dynamic, responsive, and intuitive
-            user experiences.
+            software development, including backend devlopment and 
+            automation enabling me to deliver
+            comprehensive and streamlined solutions.
           </p>
           <p className="text-xl text-muted-foreground mt-4">
-            I have in-depth knowledge of cloud computing and database services,
-            particularly with Amazon Web Services (AWS), where I design and
-            implement scalable, secure, and highly available applications.
-            Additionally, my hands-on experience with SQL and NoSQL databases
-            such as MySQL and MongoDB ensures effective data management and
-            optimised retrieval strategies tailored specifically to each project's
-            unique requirements.
+            With an in-depth knowledge of cloud computing and database services,
+            particularly with Amazon Web Services (AWS), where I've designed and
+            implemented scalable, secure, and highly available applications.
           </p>
           <p className="text-xl text-muted-foreground mt-4">
             Driven by curiosity and a commitment to continuous learning, my
             enthusiasm for technology motivates me to continually deepen my
-            software knowledge, streamline processes, enhance efficiency, and
-            improve overall system performance.
+            software knowledge and improve the quality of my final products.
           </p>
           <p className="text-xl text-muted-foreground mt-4">
             Collaboration and clear communication are integral to my approach. I
-            actively engage with stakeholders, clients, and business teams to
+            actively engage with stakeholders business teams to
             thoroughly understand their unique requirements as my ultimate goal is
             to create tailored software solutions that effectively address
             real-world challenges, consistently surpassing expectations to deliver
             exceptional outcomes. Ultimately, quality, maintainability, and
-            performance are at the heart of everything I do. I am dedicated to
+            performance are at the heart of everything I do.
+          </p>
+          <p className="text-xl text-muted-foreground mt-4">
+          I am dedicated to
             producing clean, efficient, and robust code that contributes positively
             and sustainably to the success of both my clients and the organisations
             I support.
