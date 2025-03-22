@@ -8,7 +8,9 @@ import { FloatingNav } from "@/components/ui/floating-navbar";
 import { IconHome, IconMessage, IconUser } from "@tabler/icons-react";
 import dynamic from "next/dynamic";
 import { Timeline } from "@/components/ui/timeline";
-import { BackgroundBeams } from "@/components/ui/background-beams";
+import { StickyScroll } from "@/components/ui/sticky-scroll-reveal";
+import { BackgroundBeamsWithCollision } from "@/components/ui/background-beams-with-collision";
+
 
 const World = dynamic(() => import("@/components/ui/globe").then((m) => m.World), {
   ssr: false,
@@ -425,6 +427,55 @@ export function GlobeDemo() {
   );
 }
 
+const content = [
+  {
+    title: "Collaborative Editing",
+    description:
+      "Work together in real time with your team, clients, and stakeholders. Collaborate on documents, share ideas, and make decisions quickly. With our platform, you can streamline your workflow and increase productivity.",
+    content: (
+      <div className="flex h-full w-full items-center justify-center bg-[linear-gradient(to_bottom_right,var(--cyan-500),var(--emerald-500))] text-white">
+        Collaborative Editing
+      </div>
+    ),
+  },
+  {
+    title: "Real time changes",
+    description:
+      "See changes as they happen. With our platform, you can track every modification in real time. No more confusion about the latest version of your project. Say goodbye to the chaos of version control and embrace the simplicity of real-time updates.",
+    content: (
+      <div className="flex h-full w-full items-center justify-center text-white">
+        <Image
+          src="/linear.webp"
+          width={300}
+          height={300}
+          className="h-full w-full object-cover"
+          alt="linear board demo"
+        />
+      </div>
+    ),
+  },
+  {
+    title: "Version control",
+    description:
+      "Experience real-time updates and never stress about version control again. Our platform ensures that you're always working on the most recent version of your project, eliminating the need for constant manual updates. Stay in the loop, keep your team aligned, and maintain the flow of your work without any interruptions.",
+    content: (
+      <div className="flex h-full w-full items-center justify-center bg-[linear-gradient(to_bottom_right,var(--orange-500),var(--yellow-500))] text-white">
+        Version control
+      </div>
+    ),
+  },
+  {
+    title: "Running out of content",
+    description:
+      "Experience real-time updates and never stress about version control again. Our platform ensures that you're always working on the most recent version of your project, eliminating the need for constant manual updates. Stay in the loop, keep your team aligned, and maintain the flow of your work without any interruptions.",
+    content: (
+      <div className="flex h-full w-full items-center justify-center bg-[linear-gradient(to_bottom_right,var(--cyan-500),var(--emerald-500))] text-white">
+        Running out of content
+      </div>
+    ),
+  },
+];
+
 export function TimelineDemo() {
 }
 
@@ -458,24 +509,23 @@ export default function Home() {
 
   const data = [
     {
-      title: "2021 - Present",
+      title: "2025 - Present",
       content: (
         <div>
           <p className="text-xl text-muted-foreground mt-4">
-          Bachelor of Software Engineering at RMIT University           </p>
-
-<br></br>
-<p className="text-1.1xl text-muted-foreground mt-4">
-<ul style={{ listStyleType: 'disc', paddingLeft: '20px' }}>
-<li >Gained a strong foundation in programming, software design, and systems architecture.</li>
-<li>Developed hands-on experience with web development, cloud computing, automation, and machine learning.</li>
-<li>Learned to manage the full software development lifecycle — from planning and implementation to testing and deployment.</li>
-<li>Applied Agile and Scrum methodologies in collaborative, real-world project environments.</li>
-<li>Strengthened problem-solving skills and the ability to adapt to new tools and technologies quickly.</li>
-<li>Built scalable, efficient, and user-focused software solutions through both individual and team-based projects.</li>
-<li>Gained experience in critical thinking and technical decision-making in complex software systems.</li>
-</ul>
-</p>                      
+          Continuous Improvement Intern | Robert Bosch.</p>
+          <br></br>
+          <p className="text-1.1xl text-muted-foreground mt-4">
+          <ul style={{ listStyleType: 'disc', paddingLeft: '20px' }}>
+          <li >Utilised Python for scripting and automation to streamline supply chain processes and improve efficiency.</li>
+          <li>Created internal programs using Java and JavaScript to streamline reporting processes.</li>
+          <li>Provided data analysis and reporting to business associates using SAP and Power BI programs.</li>
+          <li>Automated daily tasks and identified improvement projects to enhance workflow efficiency.</li>
+          <li>Collaborated with various internal and external stakeholders including logistics, sales, and customer service teams to create streamlined software.</li>
+          <li>Developed process documentation and recommended operational enhancements through analytical insights.</li>
+          <br></br>
+          </ul>            
+          </p>                 
           <div className="grid grid-cols-2 gap-4">
             {/* <Image
               src="/rmit.jpg"
@@ -509,23 +559,24 @@ export default function Home() {
       ),
     },
     {
-      title: "2025 - Present",
+      title: "2021 - Present",
       content: (
         <div>
           <p className="text-xl text-muted-foreground mt-4">
-          Continuous Improvement Intern | Robert Bosch.</p>
-          <br></br>
-          <p className="text-1.1xl text-muted-foreground mt-4">
-          <ul style={{ listStyleType: 'disc', paddingLeft: '20px' }}>
-          <li >Utilised Python for scripting and automation to streamline supply chain processes and improve efficiency.</li>
-          <li>Created internal programs using Java and JavaScript to streamline reporting processes.</li>
-          <li>Provided data analysis and reporting to business associates using SAP and Power BI programs.</li>
-          <li>Automated daily tasks and identified improvement projects to enhance workflow efficiency.</li>
-          <li>Collaborated with various internal and external stakeholders including logistics, sales, and customer service teams to create streamlined software.</li>
-          <li>Developed process documentation and recommended operational enhancements through analytical insights.</li>
-          <br></br>
-          </ul>            
-          </p>
+          Bachelor of Software Engineering at RMIT University           </p>
+
+<br></br>
+<p className="text-1.1xl text-muted-foreground mt-4">
+<ul style={{ listStyleType: 'disc', paddingLeft: '20px' }}>
+<li >Gained a strong foundation in programming, software design, and systems architecture.</li>
+<li>Developed hands-on experience with web development, cloud computing, automation, and machine learning.</li>
+<li>Learned to manage the full software development lifecycle — from planning and implementation to testing and deployment.</li>
+<li>Applied Agile and Scrum methodologies in collaborative, real-world project environments.</li>
+<li>Strengthened problem-solving skills and the ability to adapt to new tools and technologies quickly.</li>
+<li>Built scalable, efficient, and user-focused software solutions through both individual and team-based projects.</li>
+<li>Gained experience in critical thinking and technical decision-making in complex software systems.</li>
+</ul>
+</p>    
           <div className="grid grid-cols-2 gap-4">
           </div>
         </div>
@@ -593,6 +644,17 @@ export default function Home() {
 
       <div className="w-full bg-white dark:bg-black font-sans md:px-10">
       <Timeline data={data} />
+      <div className="w-full py-4">
+      <section className="w-full py-20 flex items-center justify-center bg-white dark:bg-black">
+        <div className="max-w-4xl px-4 text-center">s
+          <h2 className="text-3xl font-bold text-foreground">Personal Projects</h2>
+          <p className="text-xl text-muted-foreground mt-4">
+            My work and everything I've done so far
+          </p>
+        </div>
+      </section>
+      <StickyScroll content={content} />
+    </div>
     </div>
     </div>
   );
