@@ -4,14 +4,10 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { TypewriterEffect } from "@/components/ui/typewriter-effect";
 import { BackgroundLines } from "@/components/ui/background-lines";
-import { FloatingNav } from "@/components/ui/floating-navbar";
 import { IconHome, IconMessage, IconUser } from "@tabler/icons-react";
 import dynamic from "next/dynamic";
 import { Timeline } from "@/components/ui/timeline";
-import { BackgroundGradient } from "@/components/ui/background-gradient";
-import { IconAppWindow } from "@tabler/icons-react";
 import { CardBody, CardContainer, CardItem } from "@/components/ui/3d-card";
-import Link from "next/link";
 const World = dynamic(() => import("@/components/ui/globe").then((m) => m.World), {
   ssr: false,
 });
@@ -538,7 +534,6 @@ export default function Home() {
 
   return (
     <div className="dark bg-background min-h-screen">
-      <FloatingNav navItems={navItems} />
       <BackgroundLines>
         <div className="relative z-10 flex flex-col items-center justify-center min-h-screen py-20 gap-8">
           <p className="text-muted-foreground text-base mb-4">
