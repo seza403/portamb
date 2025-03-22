@@ -8,14 +8,15 @@ import { FloatingNav } from "@/components/ui/floating-navbar";
 import { IconHome, IconMessage, IconUser } from "@tabler/icons-react";
 import dynamic from "next/dynamic";
 import { Timeline } from "@/components/ui/timeline";
-import { StickyScroll } from "@/components/ui/sticky-scroll-reveal";
-import { BackgroundBeamsWithCollision } from "@/components/ui/background-beams-with-collision";
-
-
+import { BackgroundGradient } from "@/components/ui/background-gradient";
+import { IconAppWindow } from "@tabler/icons-react";
+import { CardBody, CardContainer, CardItem } from "@/components/ui/3d-card";
+import Link from "next/link";
 const World = dynamic(() => import("@/components/ui/globe").then((m) => m.World), {
   ssr: false,
 });
  
+
 export function GlobeDemo() {
   const globeConfig = {
     pointSize: 4,
@@ -427,55 +428,6 @@ export function GlobeDemo() {
   );
 }
 
-const content = [
-  {
-    title: "Collaborative Editing",
-    description:
-      "Work together in real time with your team, clients, and stakeholders. Collaborate on documents, share ideas, and make decisions quickly. With our platform, you can streamline your workflow and increase productivity.",
-    content: (
-      <div className="flex h-full w-full items-center justify-center bg-[linear-gradient(to_bottom_right,var(--cyan-500),var(--emerald-500))] text-white">
-        Collaborative Editing
-      </div>
-    ),
-  },
-  {
-    title: "Real time changes",
-    description:
-      "See changes as they happen. With our platform, you can track every modification in real time. No more confusion about the latest version of your project. Say goodbye to the chaos of version control and embrace the simplicity of real-time updates.",
-    content: (
-      <div className="flex h-full w-full items-center justify-center text-white">
-        <Image
-          src="/linear.webp"
-          width={300}
-          height={300}
-          className="h-full w-full object-cover"
-          alt="linear board demo"
-        />
-      </div>
-    ),
-  },
-  {
-    title: "Version control",
-    description:
-      "Experience real-time updates and never stress about version control again. Our platform ensures that you're always working on the most recent version of your project, eliminating the need for constant manual updates. Stay in the loop, keep your team aligned, and maintain the flow of your work without any interruptions.",
-    content: (
-      <div className="flex h-full w-full items-center justify-center bg-[linear-gradient(to_bottom_right,var(--orange-500),var(--yellow-500))] text-white">
-        Version control
-      </div>
-    ),
-  },
-  {
-    title: "Running out of content",
-    description:
-      "Experience real-time updates and never stress about version control again. Our platform ensures that you're always working on the most recent version of your project, eliminating the need for constant manual updates. Stay in the loop, keep your team aligned, and maintain the flow of your work without any interruptions.",
-    content: (
-      <div className="flex h-full w-full items-center justify-center bg-[linear-gradient(to_bottom_right,var(--cyan-500),var(--emerald-500))] text-white">
-        Running out of content
-      </div>
-    ),
-  },
-];
-
 export function TimelineDemo() {
 }
 
@@ -641,7 +593,6 @@ export default function Home() {
       <section className="w-full bg-white dark:bg-black">
         <GlobeDemo />
       </section>
-
       <div className="w-full bg-white dark:bg-black font-sans md:px-10">
       <Timeline data={data} />
       <div className="w-full py-4">
@@ -649,11 +600,58 @@ export default function Home() {
         <div className="max-w-4xl px-4 text-center">s
           <h2 className="text-3xl font-bold text-foreground">Personal Projects</h2>
           <p className="text-xl text-muted-foreground mt-4">
-            My work and everything I've done so far
-          </p>
+          These featured projects underscore my expertise through real-world solutions, highlighting my ability to tackle complex challenges, utilise diverse technologies, and manage projects effectively from conception to deployment. They showcase my commitment to building functional, user-focused applications that address specific needs and deliver tangible results.
+         </p>
         </div>
       </section>
-      <StickyScroll content={content} />
+      <section className="w-full py-5 flex items-center justify-center bg-white dark:bg-black">
+      <div className="flex flex-wrap justify-center gap-16">
+  <CardContainer>
+    <CardBody className="bg-white dark:bg-gray-950 border dark:border-white/[0.1] w-[340px] h-[400px] rounded-2xl p-4 shadow-lg">
+      <CardItem translateZ="50" className="w-full">
+        <Image
+          src="/web1.jpg"
+          alt="Web Project"
+          width={500}
+          height={300}
+          className="rounded-lg object-cover w-full h-48"
+        />
+      </CardItem>
+      <CardItem translateZ="30" className="mt-4">
+        <h3 className="text-lg font-bold text-neutral-900 dark:text-white">Medical Clinic Website</h3>
+        <p className="text-sm text-muted-foreground mt-2">
+        Developed a comprehensive website for a medical clinic, integrating a React-based front-end with a robust Node.js/Express backend. The platform features secure authentication and efficient RESTful API integration ensuring a user-friendly solution.
+
+</p>
+      </CardItem>
+    </CardBody>
+  </CardContainer>
+  <div className="flex flex-wrap justify-center gap-16">
+  <CardContainer>
+    <CardBody className="bg-white dark:bg-gray-950 border dark:border-white/[0.1] w-[340px] h-[400px] rounded-2xl p-4 shadow-lg">
+      <CardItem translateZ="50" className="w-full">
+        <Image
+          src="/web2.jpg"
+          alt="Web Project"
+          width={500}
+          height={300}
+          className="rounded-lg object-cover w-full h-48"
+        />
+      </CardItem>
+      <CardItem translateZ="30" className="mt-4">
+        <h3 className="text-lg font-bold text-neutral-900 dark:text-white">Engineering Company Website</h3>
+        <p className="text-sm text-muted-foreground mt-2">
+        Developed a dynamic website for an engineering company using React for a modern, responsive front end and Node.js/Express for efficient server-side functionality. The platform delivers a professional user experience that effectively highlights their expertise.
+
+</p>
+      </CardItem>
+    </CardBody>
+  </CardContainer>
+</div>
+
+</div>
+
+    </section>
     </div>
     </div>
     </div>
