@@ -12,10 +12,6 @@ const World = dynamic(() => import("@/components/ui/globe").then((m) => m.World)
   ssr: false,
 });
  
-
-export function TimelineDemo() {
-}
-
 export default function Home() {
   const words = [
     { text: "Welcome" },
