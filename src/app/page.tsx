@@ -410,10 +410,10 @@ export function GlobeDemo() {
           transition={{ duration: 1 }}
         >
           <h2 className="text-center text-xl md:text-4xl font-bold text-black dark:text-white">
-           What I've done so far
+           {/* What I've done so far */}
           </h2>
           <p className="text-center text-base md:text-lg font-normal text-neutral-700 dark:text-neutral-200 max-w-md mt-2 mx-auto">
-            MY EXPERIENCE, IN A TIMELINE
+            {/* MY EXPERIENCE, IN A TIMELINE */}
           </p>
         </motion.div>
         <div className="absolute w-full bottom-0 inset-x-0 h-40 bg-gradient-to-b pointer-events-none select-none from-transparent dark:to-black to-white z-40" />
@@ -494,16 +494,16 @@ export default function Home() {
         <div>
           <p className="text-xl text-muted-foreground mt-4">
           Full Stack Developer           </p>
-<br></br>
-<p className="text-1.1xl text-muted-foreground mt-4">
-<ul style={{ listStyleType: 'disc', paddingLeft: '20px' }}>
-<li >Designed and developed full-stack web applications, managing both front-end and backend development.      </li>
-<li>Built the front-end using JavaScript, React, HTML, and CSS, creating a responsive and user-friendly interface optimised for desktop and mobile users.      </li>
-<li>Developed the back end with Node.js, Express, and MySQL, implementing secure authentication, patient data management, and real-time appointment scheduling.</li>
-<li>Leveraged database services, ensuring a scalable and high-availability infrastructure.</li>
-<li>Integrated RESTful APIs for communication between front-end and back-end components, enhancing system performance and reliability.</li>
-<br></br>
-</ul>            
+          <br></br>
+          <p className="text-1.1xl text-muted-foreground mt-4">
+          <ul style={{ listStyleType: 'disc', paddingLeft: '20px' }}>
+          <li >Designed and developed full-stack web applications, managing both front-end and backend development.      </li>
+          <li>Built the front-end using JavaScript, React, HTML, and CSS, creating a responsive and user-friendly interface optimised for desktop and mobile users.      </li>
+          <li>Developed the back end with Node.js, Express, and MySQL, implementing secure authentication, patient data management, and real-time appointment scheduling.</li>
+          <li>Leveraged database services, ensuring a scalable and high-availability infrastructure.</li>
+          <li>Integrated RESTful APIs for communication between front-end and back-end components, enhancing system performance and reliability.</li>
+          <br></br>
+          </ul>            
           </p>
         </div>
       ),
@@ -514,17 +514,17 @@ export default function Home() {
         <div>
           <p className="text-xl text-muted-foreground mt-4">
           Continuous Improvement Intern | Robert Bosch.</p>
-<br></br>
-<p className="text-1.1xl text-muted-foreground mt-4">
-<ul style={{ listStyleType: 'disc', paddingLeft: '20px' }}>
-<li >Utilised Python for scripting and automation to streamline supply chain processes and improve efficiency.</li>
-<li>Created internal programs using Java and JavaScript to streamline reporting processes.</li>
-<li>Provided data analysis and reporting to business associates using SAP and Power BI programs.</li>
-<li>Automated daily tasks and identified improvement projects to enhance workflow efficiency.</li>
-<li>Collaborated with various internal and external stakeholders including logistics, sales, and customer service teams to create streamlined software.</li>
-<li>Developed process documentation and recommended operational enhancements through analytical insights.</li>
-<br></br>
-</ul>            
+          <br></br>
+          <p className="text-1.1xl text-muted-foreground mt-4">
+          <ul style={{ listStyleType: 'disc', paddingLeft: '20px' }}>
+          <li >Utilised Python for scripting and automation to streamline supply chain processes and improve efficiency.</li>
+          <li>Created internal programs using Java and JavaScript to streamline reporting processes.</li>
+          <li>Provided data analysis and reporting to business associates using SAP and Power BI programs.</li>
+          <li>Automated daily tasks and identified improvement projects to enhance workflow efficiency.</li>
+          <li>Collaborated with various internal and external stakeholders including logistics, sales, and customer service teams to create streamlined software.</li>
+          <li>Developed process documentation and recommended operational enhancements through analytical insights.</li>
+          <br></br>
+          </ul>            
           </p>
           <div className="grid grid-cols-2 gap-4">
           </div>
