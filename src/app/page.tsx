@@ -407,12 +407,6 @@ export function GlobeDemo() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1 }}
         >
-          <h2 className="text-center text-xl md:text-4xl font-bold text-black dark:text-white">
-           {/* What I've done so far */}
-          </h2>
-          <p className="text-center text-base md:text-lg font-normal text-neutral-700 dark:text-neutral-200 max-w-md mt-2 mx-auto">
-            {/* MY EXPERIENCE, IN A TIMELINE */}
-          </p>
         </motion.div>
         <div className="absolute w-full bottom-0 inset-x-0 h-40 bg-gradient-to-b pointer-events-none select-none from-transparent dark:to-black to-white z-40" />
         <div className="absolute w-full -bottom-20 h-72 md:h-full z-10">
@@ -432,7 +426,7 @@ export default function Home() {
     { text: "to" },
     { text: "my" },
     { text: "portfolio," },
-    { text: "I'm", className: "text-blue-500 dark:text-blue-500" },
+    { text: "Im", className: "text-blue-500 dark:text-blue-500" },
     { text: "Abdurrahiym.", className: "text-blue-500 dark:text-blue-500" },
   ];
 
@@ -518,7 +512,7 @@ export default function Home() {
       <BackgroundLines>
         <div className="relative z-10 flex flex-col items-center justify-center min-h-screen py-20 gap-8">
           <p className="text-muted-foreground text-base mb-4">
-            I'm a Software Developer who's aspiration is to be proficient in all realms of technology
+            I&apos;m a Software Developer who&apos;s aspiration is to be proficient in all realms of technology
           </p>
           <TypewriterEffect words={words} />
         </div>
@@ -529,7 +523,7 @@ export default function Home() {
         <div className="max-w-4xl px-4 text-center">
           <h2 className="text-3xl font-bold text-foreground">About Me</h2>
           <p className="text-xl text-muted-foreground mt-4">
-            Hello! My name is Abdurrahiym Bugday, and I'm a passionate,
+            Hello! My name is Abdurrahiym Bugday, and I&apos;m a passionate,
             detail-oriented software developer with extensive proficiency in
             Python, Java, JavaScript, C++, and a diverse range of other
             programming languages and tools. My expertise spans various areas of
@@ -539,7 +533,7 @@ export default function Home() {
           </p>
           <p className="text-xl text-muted-foreground mt-4">
             With an in-depth knowledge of cloud computing and database services,
-            particularly with Amazon Web Services (AWS), where I've designed and
+            particularly with Amazon Web Services (AWS), where I&apos;ve designed and
             implemented scalable, secure, and highly available applications.
           </p>
           <p className="text-xl text-muted-foreground mt-4">
