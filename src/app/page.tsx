@@ -6,7 +6,13 @@ import { BackgroundLines } from "@/components/ui/background-lines";
 import dynamic from "next/dynamic";
 import { Timeline } from "@/components/ui/timeline";
 import { CardBody, CardContainer, CardItem } from "@/components/ui/3d-card";
-import { GlobeDemo } from "@/components/ui/GlobeDemo";
+
+const GlobeDemo = dynamic(() =>
+  import("@/components/ui/GlobeDemo").then((mod) => mod.GlobeDemo), {
+    ssr: false,
+  }
+);
+
 
 const World = dynamic(() => import("@/components/ui/globe").then((m) => m.World), {
   ssr: false,
